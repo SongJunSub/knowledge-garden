@@ -1,8 +1,8 @@
 {
   "channel_id": "C0AJL0096H4",
   "channel_name": "개발-뉴스-dev-news",
-  "last_message_ts": "1796814611.950169",
-  "last_run_summarized_at": "2026-12-09",
-  "last_run_article_count": 23,
-  "note": "2026-12-09 실행: 지난 ts(1796713871.874439, 2026-12-08 실행 기준) 이후 신규 메시지 23건(2026-12-09 09:20~20:10 KST, GeekNews 16건 + TechArticles/카카오·올리브영·네이버D2·AWS·농심 6건 + Karl 개인 공유 1건) 전부 정리, 제외 없음. 분류: ai 15건, engineering 4건, architecture 2건, backend 1건, career 1건. **원문 접속**: 이번 실행은 WebFetch가 거의 전면 차단됐다 — news.hada.io는 평소처럼 ENOTFOUND였고, 이번엔 d2.naver.com·thehackernews.com·aws.amazon.com·tech.kakao.com·oliveyoung.tech·tech.cloud.nongshim.co.kr 등 TechArticles 경유 직접 블로그 링크까지도 대부분 WebFetch로 접속 실패했다(네트워크 허용목록 범위 축소 추정). 대부분 Slack 발췌 bullet + WebSearch 교차확인으로 보강했고, 교차확인도 실패한 경우(Vega 정확한 제품명, Nano Banana 3 공식 발표, 버섯 껍질 원문/저자, 암호학계 호소 글의 정확한 출처단체 등)는 각 노트에 '출처 한계'로 명시했다. **작업 방식**: 메인 세션이 5개 포크 서브에이전트(배치 A~E, 각 4~5건)에 조사·초안 작성을 위임했다. 배치 B는 1차 실행에서 파일을 쓰지 않고 메타 상태 메시지만 반환하는 오류가 있어 SendMessage로 재지시해 완료시켰다. 배치 A는 과정 중 카카오·AWS대륜·네이버HBase·농심보안 4건에서 중복 초안 파일(슬러그 변경 재작성)을 남겼고, 메인 세션이 최종 보고와 대조해 스테일 파일 4개를 삭제·정리했다. 전체 23건 모두 메인 세션이 find 기반 위키링크 실재를 전수 확인(dead link 0건)한 뒤 요약 1개=커밋 1개로 순차 커밋(총 23커밋), README 배치 커밋, 상태 파일 커밋을 수행했다. README 인덱스는 Slack 타임스탬프 역순(최신 먼저)으로 2026-12 섹션 최상단에 23줄을 추가했다."
+  "last_message_ts": "1796886612.030649",
+  "last_run_summarized_at": "2026-12-10",
+  "last_run_article_count": 16,
+  "note": "2026-12-10 실행: 지난 ts(1796814611.950169, 2026-12-09 실행 기준) 이후 신규 메시지 17건(2026-12-10 09:19~16:10 KST, GeekNews 16건 + TechArticles/요기요 1건) 중 16건 정리, 1건(GeekNews id=38666 'Anthropic, Claude에서 널리 쓰이는 암호를 깨는 새 기법 개발 금지')은 이틀 전 The Hacker News 경유로 이미 정리한 ai/2026-12-09-anthropic-bans-cryptography-attack-development.md와 동일한 Anthropic 사용정책 발표라서 중복 제외함(제목만 다르고 핵심 수치·대상 모델 동일). 분류: ai 10건, engineering 4건, backend 1건, frontend 1건, career 1건. **원문 접속**: news.hada.io는 이번에도 전부 ENOTFOUND(네트워크 허용목록 밖), techblog.yogiyo.co.kr도 ENOTFOUND. GitHub·arXiv 등 일부 1차 소스는 직접 접속에 성공했다(Olo, SwiftCrossUI, Jeveration). 나머지는 Slack 발췌 + WebSearch 교차확인으로 보강했고, 교차확인도 불완전한 경우(HashiCorp HCP Terraform 사고가 기존에 알려진 CI 서명키 침해와 같은 사건인지 불명확, 메타 뮤즈 '한국 출시' 공식 발표 미확인, Kimi K3.1 Pro AISI 평가가 다른 시점의 공개 AISI 보고서와 서술이 어긋남, Lobsters 정확한 스레드 URL 미확인)는 각 노트 '댓글' 섹션에 정직하게 명시했다. **작업 방식**: 메인 세션이 4개 포크 서브에이전트(배치 A~D, 각 4건)에 조사·초안 작성만 위임(커밋·README는 위임하지 않음)했고, 전부 1차 시도에서 정상 완료(재지시 불필요). 메인 세션이 16건 전체 위키링크(56개)를 find 기반으로 전수 확인(dead link 0건)한 뒤 요약 1개=커밋 1개로 순차 커밋(총 16커밋), README 배치 커밋, 상태 파일 커밋을 수행했다. README 인덱스는 Slack 타임스탬프 역순(최신 먼저)으로 2026-12 섹션 최상단에 16줄을 추가했다."
 }
