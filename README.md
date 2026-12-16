@@ -23,6 +23,7 @@
 
 ### 2026-12
 
+- [본격적인 에이전틱 커머스가 온다: 지표, ACO, 개방과 차단(Gangjoon, Threads 스크랩, n=1)](ai/2026-12-16-agentic-commerce-aco-gangjoon-threads.md) - 사람 지표 대신 ***에이전트 선택률과 기계 가독성***을 보라며 데이터 구조화, 봇 선별 개방, 대화창 결제의 3단계를 권하지만, 글이 인용한 OpenAI 즉시 결제 철수가 3단계와 부딪힌다(ai). 쿠팡 12/4 차단과 네이버 12/2 피클 차단, ChatGPT Wallet은 확인, 버드 출시와 카페24 UCP는 미확인. [[2026-12-07-b2a-economy-agent-shopping]], [[2026-09-03-claude-commerce-agents-blueprint]], [[2026-11-11-naver-commerce-api-2026-ai]] 연결. CRS: 적용 가능성 있음, 부킹엔진 앞단 WAF의 조회 봇 차단 여부와 취소 규정, 세금 포함 여부의 구조화부터 점검.
 - [AI Native 조직으로 가는 길 2부, 오늘의 문서가 내일 AI의 지식이 되기까지(카카오, 원문 접속 차단)](ai/2026-12-15-kakao-ai-native-document-to-knowledge-part2.md) - 지식 베이스는 쌓는 게 아니라 ***AI 판단을 검증하는 선순환 루프***로 유지하는 것이다(ai). [[2026-12-15-kakao-ai-native-preparation-part1]], [[2026-11-23-naver-agent-incident-triage]] 연결. CRS: 적용 가능성 있음(제한적), AI가 학습 가능한 문서 작성 정책과 판단 검증 루프를 운영 매뉴얼 갱신에 참고.
 - [AI Native 조직으로 가는 길 1부, 변화하기 위한 준비과정(카카오 DBaaS, 원문 접속 차단)](ai/2026-12-15-kakao-ai-native-preparation-part1.md) - AI 전환은 기술 도입 전에 ***표준화와 자동화부터*** 끝내야 한다(ai). [[2026-12-15-kakao-ai-native-document-to-knowledge-part2]], [[2026-08-26-musinsa-ai-native-domain-knowledge]] 연결. CRS: 적용 가능성 있음(제한적), 예약/재고 운영 프로세스 표준화를 AI 에이전트 투입보다 선행.
 - [선제 대응 3년 차, 네이버가 양자내성암호로 전환해 온 과정(네이버 D2, 원문 접속 차단)](backend/2026-12-15-naver-pqc-transition-3years-nfront.md) - nFront 엣지가 ***PQC 전환의 단일 관문***이 됐다(backend). [[2026-12-10-internet-needs-new-locks-dont-let-nsa-choose]], [[2026-12-03-nsa-immediate-pqc-transition-recommendation]] 연결. CRS: 적용 가능성 있음(제한적), 다수 OTA/PMS 연동 엔드포인트를 공통 게이트웨이에서 일괄 PQC 전환.
